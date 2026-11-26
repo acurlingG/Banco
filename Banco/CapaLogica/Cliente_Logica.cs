@@ -18,9 +18,9 @@ namespace Banco.Capa_Logica
             {
                 using (Conn = Capa_Logica.DBconn.obtenerConexion())
                 {
-                    SqlCommand cmd = new SqlCommand("Insert into cliente (codigo, nombre, edad, saldo) values (@codigo,@nombre,@edad,@saldo)", Conn)
+                    SqlCommand cmd = new SqlCommand("sp_ingresar", Conn)
                     {
-                        CommandType = CommandType.Text
+                        CommandType = CommandType.StoredProcedure   
                     };
                     cmd.Parameters.Add(new SqlParameter("@codigo", codigo));
                     cmd.Parameters.Add(new SqlParameter("@nombre", nombre));
@@ -49,9 +49,9 @@ namespace Banco.Capa_Logica
             {
                 using (Conn = Capa_Logica.DBconn.obtenerConexion())
                 {
-                    SqlCommand cmd = new SqlCommand("update cliente set nombre=@nombre, edad=@edad, saldo=@saldo where codigo=@codigo", Conn)
+                    SqlCommand cmd = new SqlCommand("sp_modificar", Conn)
                     {
-                        CommandType = CommandType.Text
+                        CommandType = CommandType.StoredProcedure
                     };
                     cmd.Parameters.Add(new SqlParameter("@codigo", codigo));
                     cmd.Parameters.Add(new SqlParameter("@nombre", nombre));
@@ -80,9 +80,9 @@ namespace Banco.Capa_Logica
             {
                 using (Conn = Capa_Logica.DBconn.obtenerConexion())
                 {
-                    SqlCommand cmd = new SqlCommand("Delete from cliente where codigo=@codigo", Conn)
+                    SqlCommand cmd = new SqlCommand("sp_eliminar", Conn)
                     {
-                        CommandType = CommandType.Text
+                        CommandType = CommandType.StoredProcedure
                     };
                     cmd.Parameters.Add(new SqlParameter("@codigo", codigo));
 

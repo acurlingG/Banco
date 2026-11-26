@@ -38,8 +38,12 @@ namespace Banco.CapaDatos
 		{
 			get { return saldo; }
 			set { saldo = value; }
-		}
+
+		
+        }
+
+		
 
 
-	}
+    }
 }

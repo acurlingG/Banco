@@ -13,9 +13,18 @@ namespace Banco.CapaPresentacion
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-           LlenarGrid();
+            LlenarGrid();
         }
 
+
+       
+            public static void MostrarAlerta(Page page, string message)
+            {
+                string script = $"<script type='text/javascript'>alert('{message}');</script>";
+                ClientScriptManager cs = page.ClientScript;
+                cs.RegisterStartupScript(page.GetType(), "AlertScript", script);
+            }
+        
         protected void LlenarGrid()
         {
             string constr = ConfigurationManager.ConnectionStrings["conexion"].ConnectionString;
@@ -33,13 +42,32 @@ namespace Banco.CapaPresentacion
 
         protected void btnAgregar_Click(object sender, EventArgs e)
         {
-           if (Capa_Logica.Cliente_Logica.Agregarclientes(int.Parse(txtcodigo.Text), txtnombre.Text, int.Parse(txtedad.Text), float.Parse(txtsaldo.Text)) > 0)
+
+            try
             {
-                LlenarGrid();
-               
+                if (Capa_Logica.Cliente_Logica.Agregarclientes(int.Parse(txtcodigo.Text), txtnombre.Text, int.Parse(txtedad.Text), float.Parse(txtsaldo.Text)) > 0)
+                {
+                    LlenarGrid();
+
+                }
+                else
+                {
+                                    }
             }
-            
+            catch (Exception ex)
+            {
+                MostrarAlerta(this, "Error al agregar el cliente." + ex);
+            }
+
+
         }
+
+
+
+
+
+
+
 
         protected void btnEditar_Click(object sender, EventArgs e)
         {
