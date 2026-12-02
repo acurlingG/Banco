@@ -71,6 +71,8 @@
     <Content Include="CapaPresentacion\Clientes.aspx" />
     <Content Include="CapaPresentacion\Inicio.aspx" />
     <Content Include="CapaPresentacion\Menu.aspx" />
+    <Content Include="CapaPresentacion\Notafinal.aspx" />
+    <Content Include="CapaPresentacion\Preguntas.aspx" />
     <Content Include="CapaPresentacion\WebForm1.aspx" />
     <Content Include="css\bootstrap.min.css" />
     <Content Include="css\bootstrap\mixins\_border-radius.css" />
@@ -94,11 +96,14 @@
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CapaDatos\Cls_Preguntas.cs" />
+    <Compile Include="CapaDatos\Cls_Respuetas.cs" />
     <Compile Include="CapaDatos\cls_usuarios.cs" />
     <Compile Include="CapaLogica\Cliente_Logica.cs" />
     <Compile Include="CapaLogica\DBconn.cs" />
     <Compile Include="CapaDatos\cls_cliente.cs" />
     <Compile Include="CapaDatos\cls_cuentacliente.cs" />
+    <Compile Include="CapaLogica\Examen_Logica.cs" />
     <Compile Include="CapaLogica\JavaScriptHelper.cs" />
     <Compile Include="CapaLogica\Usuarios_Logica.cs" />
     <Compile Include="CapaPresentacion\Clientes.aspx.cs">
@@ -121,6 +126,20 @@
     </Compile>
     <Compile Include="CapaPresentacion\Menu.aspx.designer.cs">
       <DependentUpon>Menu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CapaPresentacion\Notafinal.aspx.cs">
+      <DependentUpon>Notafinal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\Notafinal.aspx.designer.cs">
+      <DependentUpon>Notafinal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CapaPresentacion\Preguntas.aspx.cs">
+      <DependentUpon>Preguntas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CapaPresentacion\Preguntas.aspx.designer.cs">
+      <DependentUpon>Preguntas.aspx</DependentUpon>
     </Compile>
     <Compile Include="CapaPresentacion\WebForm1.aspx.cs">
       <DependentUpon>WebForm1.aspx</DependentUpon>
