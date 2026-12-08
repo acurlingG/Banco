@@ -83,6 +83,7 @@
     <Content Include="css\bootstrap\utilities\_stretched-link.css" />
     <Content Include="css\bootstrap\_media.css" />
     <Content Include="css\Estilos.css" />
+    <Content Include="css\Preguntas.css" />
     <Content Include="css\style.css" />
     <Content Include="Imagenes\fondos institucionales_Mesa de trabajo 1 copia 4.png" />
     <Content Include="Imagenes\homeicono.png" />

@@ -29,7 +29,7 @@ namespace Banco.CapaLogica
 
                 using (Conn = DBconn.obtenerConexion())
                 {
-                    SqlCommand cmd = new SqlCommand("Preguntas ", Conn)
+                    SqlCommand cmd = new SqlCommand("Preguntas", Conn)
                     {
                         CommandType = CommandType.StoredProcedure
                     };
@@ -74,7 +74,7 @@ namespace Banco.CapaLogica
 
                 using (Conn = DBconn.obtenerConexion())
                 {
-                    SqlCommand cmd = new SqlCommand("Respuestas ", Conn)
+                    SqlCommand cmd = new SqlCommand("Respuestas", Conn)
                     {
                         CommandType = CommandType.StoredProcedure
                     };

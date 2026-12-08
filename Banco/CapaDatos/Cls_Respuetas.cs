@@ -16,6 +16,11 @@ namespace Banco.CapaDatos
 
         public static int puntosObtenidos { get; set; } = 0;
 
+
+        public Cls_Respuetas()
+        {
+            puntosObtenidos = 0;
+        }
         public static void ResetPuntos()
         {
             puntosObtenidos = 0;
